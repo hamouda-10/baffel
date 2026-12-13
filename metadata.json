@@ -1,0 +1,8 @@
+{
+  "name": "بافل · أتيليه الدمى المحشوة",
+  "description": "متجر بافل للدمى المحشوة اليدوية الفاخرة باللغة العربية وبخط الرقعة الاحترافي، مع أسعار بالجنيه المصري وخيارات دفع محلية متنوعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
